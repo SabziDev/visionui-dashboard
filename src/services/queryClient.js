@@ -1,3 +1,4 @@
+/* eslint-disable @stylistic/padding-line-between-statements */
 /* eslint-disable max-params */
 /* eslint-disable unicorn/no-global-object-property-assignment */
 
@@ -59,5 +60,7 @@ const queryClient = new QueryClient({
   }),
 });
 
-window.__TANSTACK_QUERY_CLIENT__ = queryClient;
+if (import.meta.env.DEV) {
+  window.__TANSTACK_QUERY_CLIENT__ = queryClient;
+}
 export default queryClient;
