@@ -3,7 +3,6 @@ import tailwindcss from "@tailwindcss/vite";
 import react, { reactCompilerPreset } from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 import { VitePWA } from "vite-plugin-pwa";
-import simpleHtmlPlugin from "vite-plugin-simple-html";
 
 import pwaConfig from "./src/pwa.js";
 
@@ -28,9 +27,5 @@ export default defineConfig({
     tailwindcss(),
 
     VitePWA(pwaConfig),
-
-    simpleHtmlPlugin({
-      minify: true,
-    }),
   ],
 });
