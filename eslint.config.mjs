@@ -16,10 +16,9 @@ const baseRules = {
 };
 const plugins = [
   sabzidev.configs.recommended,
+  security.configs.recommended,
   sonarjs.configs.recommended,
   unicorn.configs.recommended,
-  security.configs.recommended,
-
 ];
 const pluginsRules = {
   "unicorn/filename-case": "off",
