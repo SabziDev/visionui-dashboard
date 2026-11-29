@@ -1,5 +1,6 @@
 import { defineConfig } from "@fullstacksjs/eslint-config";
 import sabzidev from "@sabzidev/eslint-rules";
+import security from "eslint-plugin-security";
 import sonarjs from "eslint-plugin-sonarjs";
 import unicorn from "eslint-plugin-unicorn";
 
@@ -17,6 +18,8 @@ const plugins = [
   sabzidev.configs.recommended,
   sonarjs.configs.recommended,
   unicorn.configs.recommended,
+  security.configs.recommended,
+
 ];
 const pluginsRules = {
   "unicorn/filename-case": "off",
