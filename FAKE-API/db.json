@@ -1,0 +1,277 @@
+{
+  "stats": {
+    "today": [
+      {
+        "id": 121,
+        "type": "MONEY",
+        "value": {
+          "type": "increase",
+          "count": 53000,
+          "change": 55
+        }
+      },
+      {
+        "id": 122,
+        "type": "USERS",
+        "value": {
+          "type": "increase",
+          "count": 2300,
+          "change": 5
+        }
+      },
+      {
+        "id": 123,
+        "type": "CLIENTS",
+        "value": {
+          "type": "decrease",
+          "count": 3052,
+          "change": 14
+        }
+      },
+      {
+        "id": 124,
+        "type": "SALES",
+        "value": {
+          "type": "increase",
+          "count": 173000,
+          "change": 8
+        }
+      }
+    ],
+    "salesOverview": [
+      {
+        "month": 1,
+        "currentYear": 320000,
+        "lastYear": 420000
+      },
+      {
+        "month": 2,
+        "currentYear": 340000,
+        "lastYear": 300000
+      },
+      {
+        "month": 3,
+        "currentYear": 290000,
+        "lastYear": 120000
+      },
+      {
+        "month": 4,
+        "currentYear": 410000,
+        "lastYear": 160000
+      },
+      {
+        "month": 5,
+        "currentYear": 450000,
+        "lastYear": 290000
+      },
+      {
+        "month": 6,
+        "currentYear": 430000,
+        "lastYear": 580000
+      },
+      {
+        "month": 7,
+        "currentYear": 480000,
+        "lastYear": 520000
+      },
+      {
+        "month": 8,
+        "currentYear": 460000,
+        "lastYear": 100000
+      },
+      {
+        "month": 9,
+        "currentYear": 390000,
+        "lastYear": 150000
+      },
+      {
+        "month": 10,
+        "currentYear": 420000,
+        "lastYear": 190000
+      },
+      {
+        "month": 11,
+        "currentYear": 470000,
+        "lastYear": 430000
+      },
+      {
+        "month": 12,
+        "currentYear": 500000,
+        "lastYear": 250000
+      }
+    ],
+    "generalData": [
+      {
+        "id": 131,
+        "type": "USERS",
+        "value": "32,984",
+        "percentProgress": 80
+      },
+      {
+        "id": 132,
+        "type": "CLICKS",
+        "value": "2,42m",
+        "percentProgress": 45
+      },
+      {
+        "id": 133,
+        "type": "SALES",
+        "value": "$2,400",
+        "percentProgress": 90
+      },
+      {
+        "id": 134,
+        "type": "ITEMS",
+        "value": "320",
+        "percentProgress": 60
+      }
+    ]
+  },
+  "admins": [
+    {
+      "id": "31",
+      "profile": {
+        "fullName": "SabziDev",
+        "bio": "pages.private.profile.profileInfo.desc",
+        "mobile": "+98 991 194 3412",
+        "location": "Tehran, Iran",
+        "email": "SabziDev@gmail.com",
+        "password": "admin"
+      },
+      "settings": {
+        "account": [
+          {
+            "key": "account.emailMeWhenSomeoneFollowsMe",
+            "title": "pages.private.profile.platformSettings.checkboxInputs.emailMeWhenSomeoneFollowsMe",
+            "isActive": false
+          },
+          {
+            "key": "account.emailMeWhenSomeoneAnswersTo",
+            "title": "pages.private.profile.platformSettings.checkboxInputs.emailMeWhenSomeoneAnswersTo",
+            "isActive": false
+          },
+          {
+            "key": "account.emailMeWhenSomeoneMentionsMe",
+            "title": "pages.private.profile.platformSettings.checkboxInputs.emailMeWhenSomeoneMentionsMe",
+            "isActive": true
+          }
+        ],
+        "application": [
+          {
+            "key": "application.newLaunchesAndProjects",
+            "title": "pages.private.profile.platformSettings.checkboxInputs.newLaunchesAndProjects",
+            "isActive": true
+          },
+          {
+            "key": "application.monthlyProductUpdates",
+            "title": "pages.private.profile.platformSettings.checkboxInputs.monthlyProductUpdates",
+            "isActive": true
+          },
+          {
+            "key": "application.subscribeToNewsletter",
+            "title": "pages.private.profile.platformSettings.checkboxInputs.subscribeToNewsletter",
+            "isActive": false
+          },
+          {
+            "key": "application.receiveMailsWeekly",
+            "title": "pages.private.profile.platformSettings.checkboxInputs.receiveMailsWeekly",
+            "isActive": true
+          }
+        ]
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "41",
+      "fullName": "Esthera Jackson",
+      "email": "esthera@simmmple.com",
+      "imgSrc": "/images/pictures/users/avatar.webp",
+      "function": "pages.private.tables.authorTable.function.manager",
+      "status": "online",
+      "employed": "14/06/21"
+    },
+    {
+      "id": "42",
+      "fullName": "Alexa Liras",
+      "email": "alexa@simmmple.com",
+      "imgSrc": "/images/pictures/users/avatar.webp",
+      "function": "pages.private.tables.authorTable.function.programmer",
+      "status": "offline",
+      "employed": "29/09/20"
+    },
+    {
+      "id": "43",
+      "fullName": "Laurent Michael",
+      "email": "laurent@simmmple.com",
+      "imgSrc": "/images/pictures/users/avatar.webp",
+      "function": "pages.private.tables.authorTable.function.executive",
+      "status": "online",
+      "employed": "09/06/21"
+    },
+    {
+      "id": "44",
+      "fullName": "Freduardo Hill",
+      "email": "freduardo@simmmple.com",
+      "imgSrc": "/images/pictures/users/avatar.webp",
+      "function": "pages.private.tables.authorTable.function.manager",
+      "status": "online",
+      "employed": "02/01/23"
+    },
+    {
+      "id": "45",
+      "fullName": "Daniel Thomas",
+      "email": "daniel@simmmple.com",
+      "imgSrc": "/images/pictures/users/avatar.webp",
+      "function": "pages.private.tables.authorTable.function.manager",
+      "status": "offline",
+      "employed": "14/06/21"
+    },
+    {
+      "id": "46",
+      "fullName": "Mark Wilson",
+      "email": "mark@simmmple.com",
+      "imgSrc": "/images/pictures/users/avatar.webp",
+      "function": "pages.private.tables.authorTable.function.designer",
+      "status": "offline",
+      "employed": "18/07/26"
+    }
+  ],
+  "projects": [
+    {
+      "id": "51",
+      "title": "projects.adobexd",
+      "imgSrc": "/images/pictures/projects/adobexd.webp",
+      "budget": 14000,
+      "completion": 60
+    },
+    {
+      "id": "52",
+      "title": "projects.fixErrors",
+      "imgSrc": "/images/pictures/projects/fix-errors.webp",
+      "budget": 0,
+      "completion": 100
+    },
+    {
+      "id": "53",
+      "title": "projects.spotify",
+      "imgSrc": "/images/pictures/projects/spotify.webp",
+      "budget": 32000,
+      "completion": 100
+    },
+    {
+      "id": "54",
+      "title": "projects.addNewPricingPage",
+      "imgSrc": "/images/pictures/projects/add-new-pricing-page.webp",
+      "budget": 400,
+      "completion": 25
+    },
+    {
+      "id": "55",
+      "title": "projects.redesign",
+      "imgSrc": "/images/pictures/projects/redesign.webp",
+      "budget": 7600,
+      "completion": 40
+    }
+  ]
+}
