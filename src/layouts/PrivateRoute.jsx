@@ -11,7 +11,7 @@ const PrivateRoute = () => {
   const { admin } = useGetAdmin();
   const { adminId } = useAuth();
 
-  if (adminId !== admin?.id) return <Navigate to="/signin" replace />;
+  if (String(adminId) !== admin?.id) return <Navigate to="/signin" replace />;
   return <MainLayout />;
 };
 
