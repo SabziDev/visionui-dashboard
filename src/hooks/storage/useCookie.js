@@ -40,12 +40,12 @@ const useCookie = ({ key, defaultValue }) => {
       ["max-age", options?.maxAge],
     ];
     for (const [optionKey, optionValue] of cookieOptions) {
-      if (optionValue === undefined) continue;
+      if (optionValue === undefined || optionValue === false) continue;
 
       cookie +=
         optionValue === true
           ? `; ${optionKey}`
-          : `; ${optionKey}=${optionValue}`;
+          : `; ${optionKey}=${String(optionValue)}`;
     }
 
     document.cookie = cookie;
