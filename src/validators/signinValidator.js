@@ -18,4 +18,4 @@ const signinSchema = z.object({
   rememberMe: z.boolean(),
 });
 
-export default signinSchema;
+export { signinSchema };
