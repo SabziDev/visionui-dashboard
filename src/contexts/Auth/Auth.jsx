@@ -20,10 +20,6 @@ const AuthContextProvider = ({ children }) => {
 const useAuth = () => {
   const context = use(AuthContext);
 
-  if (!context) {
-    throw new Error("This hook(context) must be used within its provider!");
-  }
-
   return context;
 };
 
